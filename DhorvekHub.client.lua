@@ -251,7 +251,10 @@ createLabel(visual, "CONFIGURAÇÕES VISUAIS")
 
 local markers = false
 
-local markerButton = createButton(
+-- CORREÇÃO DO MARKER BUTTON
+local markerButton
+
+markerButton = createButton(
     visual,
     "Marcadores de teste: OFF",
     function()
